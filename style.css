@@ -1,0 +1,74 @@
+body {
+  font-family: 'Tajawal', sans-serif;
+  background: linear-gradient(135deg, #e6f7f4, #fdfdfd);
+  margin: 0;
+  padding: 0;
+  color: #333;
+  text-align: center;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #00695c;
+}
+
+.motivation {
+  background: #f1fdfb;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.btn {
+  display: inline-block;
+  background: #009688;
+  color: white;
+  padding: 12px 20px;
+  margin: 10px 0;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #00796b;
+}
+
+.adhkar-list {
+  text-align: right;
+  margin: 20px 0;
+}
+
+.adhkar-item {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  margin-bottom: 12px;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.adhkar-item:hover {
+  background: #f1fdfb;
+}
+
+footer {
+  margin-top: 40px;
+  padding: 10px;
+  background: #f9f9f9;
+  border-top: 1px solid #ddd;
+  font-size: 0.9rem;
+  color: #555;
+}
